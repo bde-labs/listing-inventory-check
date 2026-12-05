@@ -1,0 +1,3 @@
+month_date_yyyymm,cbsa_code,quality_flag,active_listing_count,pending_listing_count,pending_ratio,total_listing_count
+202610,99990,0,10,2,0.2,12
+202610,,,500,,,
