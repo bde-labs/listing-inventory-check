@@ -1,0 +1,2 @@
+month_date_yyyymm,county_fips,quality_flag,active_listing_count,active_listing_count_mm,pending_listing_count,pending_ratio,total_listing_count
+202610,99001,0,100,25.0,20,0.2,120
