@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests
+python3 -B -m listing_inventory_check --prev samples/county-clean-prev.csv samples/county-clean.csv >/dev/null
